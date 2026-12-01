@@ -1,6 +1,6 @@
 # Nascoron
 
-Agentic decoy fleets that collect intelligence on criminal networks.
+Agent swarms that collect intelligence on criminal networks.
 
 - **Role:** cofounder and CEO.
 - **Status:** building the product. Raising spring 2027.
